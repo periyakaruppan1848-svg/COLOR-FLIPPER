@@ -1,0 +1,225 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Animated Gradient Background */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460, #533483);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    display: flex;
+    flex-direction: column;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Navbar */
+/* Navbar */
+nav {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+    background: #bc48ff;
+    border-bottom: 1px solid #e6e6e6;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Title */
+nav h1 {
+    font-size: 26px;
+    font-weight: 600;
+    color: #222;
+    letter-spacing: 0.5px;
+}
+
+/* Color Code Display */
+#color {
+    font-size: 15px;
+    font-weight: 600;
+    color: #444;
+    background: #f5f7fa;
+    padding: 8px 20px;
+    border-radius: 25px;
+    border: 1px solid #e4e6eb;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+#color:hover {
+    background: #eef1f6;
+}
+
+/* Wrapper */
+#wrap {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Glass Card */
+#container {
+    padding: 80px 100px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    transition: 0.4s;
+}
+
+/* Hover floating effect */
+#container:hover {
+    transform: translateY(-10px);
+}
+
+/* Button */
+#bttn {
+    padding: 16px 45px;
+    font-size: 18px;
+    border: none;
+    border-radius: 40px;
+    color: white;
+    background: linear-gradient(45deg, #ff0080, #ff8c00);
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: 0.35s;
+    box-shadow: 0 10px 25px rgba(255, 0, 128, 0.4);
+}
+
+/* Button Hover */
+#bttn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 35px rgba(255, 0, 128, 0.7);
+}
+
+/* Button Active */
+#bttn:active {
+    transform: scale(0.95);
+}
+
+
+
+/* ============================ */
+/*        MEDIA QUERY AND RESPONSIVE VIEWS */
+/* ============================ */
+
+
+/* ============================= */
+/* Responsive Design */
+/* ============================= */
+
+/* Large Tablets / Small Laptops */
+@media (max-width:1024px) {
+
+    nav {
+        padding: 0 40px;
+    }
+
+    #container {
+        padding: 60px 70px;
+    }
+
+}
+
+
+/* Tablets */
+@media (max-width:768px) {
+
+    nav {
+        padding: 0 30px;
+        height: 65px;
+    }
+
+    nav h1 {
+        font-size: 22px;
+    }
+
+    #color {
+        font-size: 13px;
+        padding: 6px 16px;
+    }
+
+    #container {
+        padding: 50px 60px;
+    }
+
+    #bttn {
+        padding: 14px 35px;
+        font-size: 16px;
+    }
+
+}
+
+
+/* Mobile Devices */
+@media (max-width:480px) {
+
+    nav {
+        padding: 0 20px;
+        height: 60px;
+    }
+
+    nav h1 {
+        font-size: 18px;
+    }
+
+    #color {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+
+    #container {
+        padding: 40px 30px;
+        border-radius: 15px;
+    }
+
+    #bttn {
+        padding: 12px 28px;
+        font-size: 15px;
+    }
+
+}
+
+
+/* Small Phones */
+@media (max-width:320px) {
+
+    nav h1 {
+        font-size: 16px;
+    }
+
+    #container {
+        padding: 35px 20px;
+    }
+
+    #bttn {
+        font-size: 14px;
+        padding: 10px 22px;
+    }
+
+}
